@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WeatherPro - Get current weather and 5-day forecast for any city">
+    <title>WeatherPro - Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="top-bar">
+            <h1>WeatherPro</h1>
+            <button id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+        </header>
+
+        <div class="search-box" role="search">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Enter city name..." 
+                aria-label="City name"
+                autocomplete="off"
+            >
+            <button onclick="getWeatherByCity()" aria-label="Search weather by city">Search</button>
+            <button onclick="getLocationWeather()" aria-label="Get weather by current location" title="Use my location">📍</button>
+        </div>
+
+        <main>
+            <section id="currentWeather" class="card" aria-live="polite">
+                <!-- Current weather will be displayed here -->
+            </section>
+
+            <h2>5 Day Forecast</h2>
+            <section id="forecast" class="forecast" aria-label="5-day weather forecast">
+                <!-- Forecast will be displayed here -->
+            </section>
+        </main>
+
+        <footer>
+            <p>Demo Mode - Enter a city or use your location to see real weather data</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
